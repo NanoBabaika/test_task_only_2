@@ -1,0 +1,25 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Страница — 1" id="moJ1HrAE0O9Ji5My2svs">
+    <mxGraphModel dx="705" dy="843" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ffdp1Do4KppmSqaGSxbZ-1" value="&lt;pre style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; font-family: Menlo, Monaco, Consolas, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Ubuntu Mono&amp;quot;, &amp;quot;DejaVu Sans Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, &amp;quot;JetBrains Mono&amp;quot;, &amp;quot;Fira Code&amp;quot;, Cousine, &amp;quot;Roboto Mono&amp;quot;, &amp;quot;Courier New&amp;quot;, Courier, sans-serif, system-ui; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(249, 250, 251); text-align: start; margin: 0px !important;&quot;&gt;[Инфоблок &quot;Категории комфорта&quot;]&lt;br/&gt;- ID&lt;br/&gt;- NAME&lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="130" y="150" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ffdp1Do4KppmSqaGSxbZ-2" value="&lt;br&gt;&lt;div&gt;[Инфоблок &quot;Автомобили&quot; ID=7]&lt;/div&gt;&lt;div&gt;&amp;nbsp;- ID&amp;nbsp;&lt;/div&gt;&lt;div&gt;- NAME&amp;nbsp;&lt;/div&gt;&lt;div&gt;- CAR_NUMBER&amp;nbsp;&lt;/div&gt;&lt;div&gt;- DRIVER_NAME&amp;nbsp;&lt;/div&gt;&lt;div&gt;- COMFORT_CATEGORY (привязка к элементу инфоблока &quot;Категории комфорта&quot;)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="130" y="320" width="310" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ffdp1Do4KppmSqaGSxbZ-3" value="[HL-блок &quot;Должности&quot;]&amp;nbsp;&lt;div&gt;- ID - UF_NAME&amp;nbsp;&lt;/div&gt;&lt;div&gt;- UF_COMFORT_ID (строка &quot;277/278&quot;)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="130" y="500" width="300" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="ffdp1Do4KppmSqaGSxbZ-4" value="&amp;nbsp;[Пользователи b_user]&amp;nbsp;&lt;div&gt;- ID&amp;nbsp;&lt;/div&gt;&lt;div&gt;- UF_POSITION_ID (-&amp;gt; HL-блок &quot;Должности&quot;)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="130" y="670" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ffdp1Do4KppmSqaGSxbZ-5" value="[Пользователи b_user]&amp;nbsp;&lt;div&gt;- ID&amp;nbsp;&lt;/div&gt;&lt;div&gt;- UF_POSITION_ID (-&amp;gt; HL-блок &quot;Должности&quot;)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="130" y="820" width="300" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
