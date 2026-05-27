@@ -8,10 +8,6 @@
 
 Возвращает JSON с моделями, категориями комфорта, госномерами и водителями.
 
-## Где лежит
-Папка компонента: `/local/components/local/cars.free.list/`  
-Вызов в коде: `$APPLICATION->IncludeComponent('local:cars.free.list', '', []);`
-
 ## Как запустить
 1. Разместить папку `cars.free.list` в `/local/components/local/` 
 2. Вызать компонент на странице (например, в файле `/test_cars.php`) с обязательными GET-параметрами: test_cars.php?date_start=28.05.2026 13:00:00&date_end=28.05.2026 14:00:00
